@@ -1,3 +1,10 @@
+## Migration notice
+
+This repository has moved to Codeberg. 
+
+<https://codeberg.org/KBNLresearch/europeananp-ner>
+
+
 Named Entity Recognition Tool for <br>[Europeana Newspapers](http://www.europeana-newspapers.eu/) [![Build Status](https://secure.travis-ci.org/KBNLresearch/europeananp-ner.png?branch=master)](http://travis-ci.org/KBNLresearch/europeananp-ner)
 ------------------------------------------------------
 
